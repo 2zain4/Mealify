@@ -1,0 +1,111 @@
+/* ============ موبايل كبير (>= 640px) ============ */
+@media screen and (min-width: 640px) {
+
+  /* Home: نص + صورة جنب بعض */
+  .container {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .home_desc {
+    width: 50%;
+  }
+
+  .home_logo {
+    width: 50%;
+    text-align: center;
+  }
+
+  /* Chefs cards */
+  .card {
+    width: 80%;
+  }
+
+  /* Gallery */
+  .img_grid {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+/* ============ تابلت (>= 768px) ============ */
+@media screen and (min-width: 768px) {
+
+  /* Chefs: عمودين */
+  .chefs_cards {
+    justify-content: center;
+  }
+
+  .card {
+    width: calc(50% - 20px);
+  }
+
+  /* Gallery: عمودين */
+  .img_grid {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .item {
+    width: calc(50% - 10px);
+  }
+
+  /* Contact info: بلوكين جنب بعض */
+  .contact_info {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .contact_info .top,
+  .contact_info .bottom {
+    width: 45%;
+  }
+
+  /* Footer: عمودين تقريبًا */
+  footer {
+    justify-content: center;
+  }
+
+  footer .left,
+  footer .center,
+  footer .right {
+    width: 45%;
+    max-width: none;
+  }
+}
+
+/* ============ لابتوب / ديسكتوب (>= 1024px) ============ */
+@media screen and (min-width: 1024px) {
+
+  /* Chefs: 3 كروت جنب بعض */
+  .card {
+    width: calc(33.333% - 20px);
+  }
+
+  /* Gallery: 3 أعمدة */
+  .item {
+    width: calc(33.333% - 20px);
+  }
+
+  /* Contact info: أوسع شوية */
+  .contact_info .top,
+  .contact_info .bottom {
+    width: 40%;
+  }
+
+  /* Footer: 3 أعمدة متساوية */
+  footer {
+    flex-wrap: nowrap;
+  }
+
+  footer .left,
+  footer .center,
+  footer .right {
+    width: 30%;
+  }
+}
